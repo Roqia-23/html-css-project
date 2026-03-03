@@ -1,0 +1,181 @@
+@media screen and (max-width:990px){
+
+    .header-nav ul,
+    .badge-icon,
+    .nav-top{
+        display:none;
+    }
+
+    .header-nav{
+        justify-content: space-between;
+        padding: 20px 70px;
+    }
+
+    .hamburger{
+        display: block;
+    }
+    .hero-content{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0 80px 50px;
+    }
+    .hero-img{
+        order:-1;
+        max-width: 450px;
+    }
+    .hero-text{
+        margin-left:0;
+        width: 90%;
+    }
+    .category-title , .featured-title{
+        max-width: 90%;
+    }
+    .card{
+        flex: 0 1 200px;
+    }
+    .category-cards{
+        margin: 0 20px;
+    }
+    .card-top{
+        padding:  10px 10px 0;
+    }
+    footer .container{
+        padding:0 100px ;
+    }
+    footer .copy-right{
+        padding-left: 100px;
+    }
+
+    /* page about */
+    .hero-box{
+        padding: 0 70px;
+        min-height: 400px;
+    }
+    .services-grid{
+        grid-template-columns: repeat(2,0.80fr);
+        padding: 0 100px;
+    }
+    .section-head, .brand-heading {
+        max-width: 700px;
+    }
+    .brand-container .brand .brand-link img{
+        max-width: 55px;
+    }
+}
+@media screen  and (max-width:768px){
+    .container{
+         padding: 0 16px;
+     }
+    .header-nav ul,
+    .badge-icon,
+    .nav-top{
+        display:none;
+    }
+
+    .header-nav{
+        justify-content: space-between;
+        padding: 16px  80px;
+    }
+
+    .hamburger{
+        display: block;
+    }
+    .category-title , .featured-title{
+        max-width: 100%;
+    }
+    .category-cards{
+        margin: 0 20px;
+        flex-direction: column;
+    
+    }
+    .card{
+        /* flex: 0 1 100px; */
+        width: min(90%, 500px);
+    }
+    .card-top{
+        padding:  10px 10px 0;
+    }
+    .products{
+        grid-template-columns: 1fr;
+        justify-items: center;
+        row-gap: 20px;
+    }
+    .products article{
+      max-width: 500px;
+   }
+    .second-part-footer{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+    .first-part-footer{
+        grid-template-columns: 1fr;
+        row-gap: 40px;
+    }
+    footer .container{
+        padding:0 120px ;
+    }
+    footer .copy-right{
+        padding-left: 120px;
+    }
+
+    /* page about */
+    .hero-box{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 100px 0;
+    }
+
+    .text-part{
+        flex: none;
+        width: 76%;
+    }
+    .img-part{
+        flex: none;
+        width: 73%;
+    }
+    .section-head, .brand-heading {
+        max-width: 500px;
+    }
+    .services-grid{
+        grid-template-columns: 1fr;
+        justify-content: center;
+        row-gap: 50px;
+    }
+    .brand-container{
+        gap: 30px;
+    }
+    .brand-container .brand .brand-link img{
+        max-width: 83px;
+    }
+
+    }
+@media screen  and (max-width:480px){
+
+    .nav-top{
+        display: none;
+    }
+     
+
+    .header-nav ul{
+        display: none;
+    }
+
+    .badge-icon{
+        display: none;
+    }
+
+    .header-nav{
+        justify-content: space-between;
+
+    }
+
+    .hamburger{
+        display: block;
+    }
+    .logo-text{
+        font-size: 3em;
+    }
+}
