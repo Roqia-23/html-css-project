@@ -65,21 +65,11 @@
 }
 @media screen  and (max-width:768px){
     .container{
-         padding: 0 16px;
-     }
-    .header-nav ul,
-    .badge-icon,
-    .nav-top{
-        display:none;
+        padding: 0 16px;
     }
-
     .header-nav{
         justify-content: space-between;
-        padding: 16px  80px;
-    }
-
-    .hamburger{
-        display: block;
+        padding: 16px  70px;
     }
     .category-title , .featured-title{
         max-width: 100%;
@@ -90,7 +80,6 @@
     
     }
     .card{
-        /* flex: 0 1 100px; */
         width: min(90%, 500px);
     }
     .card-top{
@@ -114,10 +103,10 @@
         row-gap: 40px;
     }
     footer .container{
-        padding:0 120px ;
+        padding:0 80px ;
     }
     footer .copy-right{
-        padding-left: 120px;
+        padding-left: 80px;
     }
 
     /* page about */
@@ -152,30 +141,45 @@
     }
 
     }
-@media screen  and (max-width:480px){
-
-    .nav-top{
-        display: none;
+@media screen  and (max-width:576px){
+    .container{
+        padding: 0;
     }
-     
-
-    .header-nav ul{
-        display: none;
-    }
-
-    .badge-icon{
-        display: none;
-    }
-
     .header-nav{
-        justify-content: space-between;
+        padding: 16px  10px;
+    }
+    .hero-content{
+        padding: 0 30px 40px;
+    }
+    .category-cards{
+        margin: 0;
+    }
+    footer .container{
+        padding:0 10px;
+    }
+    footer .copy-right{
+        padding-left: 10px;
+    }
+    .second-part-footer form{
+      width: 100%;
+  }
 
+  .second-part-footer form input{
+      flex: 1;
+      min-width: 0;
+      padding:10px 12px;
+  }
+
+  .second-part-footer form button{
+      flex-shrink: 0;
+      white-space: nowrap;
+  }
+  .brand-container{
+    gap: 20px;
+  }
+  .brand-container .brand .brand-link img{
+        max-width: 30px;
     }
 
-    .hamburger{
-        display: block;
-    }
-    .logo-text{
-        font-size: 3em;
-    }
+    
 }
