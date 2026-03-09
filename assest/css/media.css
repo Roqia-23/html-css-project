@@ -1,3 +1,11 @@
+@media screen and (max-width:1022px){
+    .related-products-card{
+        grid-template-columns: repeat(3,1fr);
+    }
+    .disabled{
+        display: none;
+    }
+}
 @media screen and (max-width:990px){
 
     .header-nav ul,
@@ -62,7 +70,29 @@
     .brand-container .brand .brand-link img{
         max-width: 55px;
     }
+    .aside-card-container{
+        flex-direction: column;
+    }
+    .aside{
+        width: 85%;
+        margin: auto;
+    }
+    .shop-cards{
+        width: 85%;
+        margin: auto;
+    }
+    
+    .shop-single-flex{
+        flex-direction: column;
+        align-items: center;
+    }
+    .photoes ,.details-container{
+        width: 70%;
+    }
+
 }
+
+
 @media screen  and (max-width:768px){
     .container{
         padding: 0 16px;
@@ -139,7 +169,41 @@
     .brand-container .brand .brand-link img{
         max-width: 83px;
     }
+    .shop-cards .filters{
+        flex-direction: column;
+        margin: 0;
+    }
+    .select-option{
+        width: 100%;
+        padding: 12px 0;
+        margin-bottom: 10px;
+    }
+    .cards-container{
+        grid-template-columns: 1fr;
+        font-size: 12px;
+    }
+    .cards-sh h3 a{
+        font-size: 12px;
+    }
+    .flex-input{
+        flex-direction: column;
+        gap: 5px;
+    }
 
+    }
+@media screen  and (max-width:600px){
+     .related-products-card{
+        grid-template-columns: repeat(2,1fr);
+     }
+     .disabled2{
+        display: none;
+     }
+    .contact-form{
+        width: 100%;
+    }
+    .contact-form form{
+        width: 100%;
+    }
     }
 @media screen  and (max-width:576px){
     .container{
@@ -162,24 +226,32 @@
     }
     .second-part-footer form{
       width: 100%;
-  }
+    }
 
-  .second-part-footer form input{
+    .second-part-footer form input{
       flex: 1;
       min-width: 0;
       padding:10px 12px;
-  }
+    }
 
-  .second-part-footer form button{
+    .second-part-footer form button{
       flex-shrink: 0;
       white-space: nowrap;
-  }
-  .brand-container{
-    gap: 20px;
-  }
-  .brand-container .brand .brand-link img{
+    }
+    .brand-container{
+      gap: 20px;
+    }
+    .brand-container .brand .brand-link img{
         max-width: 30px;
     }
 
-    
+   .aside{
+        width: 100%;
+        padding: 0;
+    }
+    .shop-cards{
+       margin: 0;
+       width: 100%;
+       padding: 0;
+    }
 }
